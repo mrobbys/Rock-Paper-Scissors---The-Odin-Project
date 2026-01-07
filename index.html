@@ -1,12 +1,36 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="id">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Rock Paper Scissors</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Batu Kertas Gunting - UI</title>
+    <style>
+        body { font-family: sans-serif; text-align: center; padding-top: 50px; }
+        .btn { padding: 10px 20px; font-size: 16px; cursor: pointer; margin: 5px; }
+        #results { margin-top: 20px; border-top: 1px solid #ccc; padding-top: 20px; }
+        #main-lagi { margin-top: 20px; background-color: #4CAF50; color: white; border: none; border-radius: 5px; cursor: pointer; }
+    </style>
 </head>
 <body>
-  
-  <script src="script.js"></script>
+
+    <h1>Batu, Kertas, Gunting</h1>
+    
+    <div class="controls">
+        <button class="btn" id="batu">Batu</button>
+        <button class="btn" id="kertas">Kertas</button>
+        <button class="btn" id="gunting">Gunting</button>
+    </div>
+
+    <div id="results">
+        <p id="human-choice">Pilihan Kamu: -</p>
+        <p id="computer-choice">Pilihan Komputer: -</p>
+        <h3 id="round-result">Klik tombol untuk mulai bermain!</h3>
+        <p id="score">Skor Akhir - Kamu: 0, Komputer: 0</p>
+        <h2 id="final-winner" style="color: blue;"></h2>
+    </div>
+
+    <button hidden id="main-lagi" class="btn">Main Lagi</button>
+
+    <script src="script.js"></script>
 </body>
 </html>
